@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 566" width="400" height="566" role="img" aria-labelledby="t d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
-<title id="t">Receipt: Ojasvi Poonia, AI systems that show their work</title>
+<title id="t">Receipt: Ojasvi Poonia, ML, AI security and backend projects</title>
 <desc id="d">Tracebait 350+ tests, deterministic scoring with no LLM judge. Recura +7.28 percentage points vs a randomised 20% holdout on a synthetic benchmark. Prompt evaluator r = 0.932 agreement with an LLM judge on 20 prompts. ink2midi writer-disjoint split. AdaptiveThink-RL GSM8K pass@1 64.2 to 76.8, team of two. Claims without a link: 0. Known limits: disclosed.</desc>
 <style>
     .paper { animation: print 2.4s steps(24, end) 0.2s both; }
@@ -16,7 +16,7 @@
 <g class="paper">
 <path d="M30,14 H370 V540 L365.0,548 L360.0,540 L355.0,548 L350.0,540 L345.0,548 L340.0,540 L335.0,548 L330.0,540 L325.0,548 L320.0,540 L315.0,548 L310.0,540 L305.0,548 L300.0,540 L295.0,548 L290.0,540 L285.0,548 L280.0,540 L275.0,548 L270.0,540 L265.0,548 L260.0,540 L255.0,548 L250.0,540 L245.0,548 L240.0,540 L235.0,548 L230.0,540 L225.0,548 L220.0,540 L215.0,548 L210.0,540 L205.0,548 L200.0,540 L195.0,548 L190.0,540 L185.0,548 L180.0,540 L175.0,548 L170.0,540 L165.0,548 L160.0,540 L155.0,548 L150.0,540 L145.0,548 L140.0,540 L135.0,548 L130.0,540 L125.0,548 L120.0,540 L115.0,548 L110.0,540 L105.0,548 L100.0,540 L95.0,548 L90.0,540 L85.0,548 L80.0,540 L75.0,548 L70.0,540 L65.0,548 L60.0,540 L55.0,548 L50.0,540 L45.0,548 L40.0,540 L35.0,548 L30.0,540 Z" fill="#fffdf6" filter="url(#shadow)"/>
 <text x="200" y="58" font-size="22" text-anchor="middle" font-weight="700" fill="#1f2328" letter-spacing="3">OJASVI POONIA</text>
-<text x="200" y="80" font-size="13" text-anchor="middle" font-weight="400" fill="#59636e" letter-spacing="0">AI systems that show their work</text>
+<text x="200" y="80" font-size="13" text-anchor="middle" font-weight="400" fill="#59636e" letter-spacing="0">ML · AI security · backend</text>
 <text x="200" y="98" font-size="11" text-anchor="middle" font-weight="400" fill="#8c959f" letter-spacing="0">github.com/Ojasvi-Poonia</text>
 <line x1="52" y1="114" x2="348" y2="114" stroke="#8c959f" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="52" y="136" font-size="11" text-anchor="start" font-weight="400" fill="#59636e" letter-spacing="2">ITEM</text>

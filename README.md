@@ -1,22 +1,16 @@
 <p align="center">
-  <img src="assets/receipt.svg" width="380" alt="A printed receipt titled Ojasvi Poonia, AI systems that show their work. Items and proof: Tracebait, 350+ tests, deterministic scoring with no LLM judge. Recura, +7.28 pp lift vs a randomised 20% holdout on a synthetic benchmark. Prompt eval, r = 0.932 agreement with an LLM judge, n = 20. ink2midi, no writer shared across splits. AdaptiveThink-RL, GSM8K pass@1 64.2 to 76.8, team of two. Claims without a link: 0. Known limits: disclosed. A red stamp reads: receipts below.">
+  <img src="assets/receipt.svg" width="380" alt="A printed receipt titled Ojasvi Poonia, ML, AI security and backend. Items and proof: Tracebait, 350+ tests, deterministic scoring with no LLM judge. Recura, +7.28 pp lift vs a randomised 20% holdout on a synthetic benchmark. Prompt eval, r = 0.932 agreement with an LLM judge, n = 20. ink2midi, no writer shared across splits. AdaptiveThink-RL, GSM8K pass@1 64.2 to 76.8, team of two. Claims without a link: 0. Known limits: disclosed. A red stamp reads: receipts below.">
 </p>
 
-### I build AI systems that have to show their work.
+### Hi, I'm Ojasvi
 
-Agents, evaluations and backends where every number links to the test, dataset or CI run behind it, and what isn't proven yet is written down next to it.
+I work on machine learning, AI security and evaluation, and backend systems, mostly in Python and Go. Each project below links to the tests, data or CI runs behind its numbers, and notes what hasn't been measured yet.
 
 <samp>[LinkedIn](https://linkedin.com/in/ojasvi-poonia) · [Email](mailto:i.ojasvipoonia@gmail.com) · [Open source](#open-source)</samp>
 
 ---
 
-#### How I work
-
-- **Code grades the model.** Scoring is deterministic code: exact statistical tests, fixed rubrics, recorded fixtures. No LLM marks another LLM's homework.
-- **Controls before claims.** Randomised holdouts, A/A and placebo checks, ablations that report what didn't help.
-- **The limits ship with the result.** Each project below says what it has not proven yet.
-
-#### Selected work, with receipts
+#### Projects
 
 → **[Tracebait](https://github.com/Ojasvi-Poonia/Tracebait)** · AI security · Python, MCP, Hypothesis<br>
 Can attacker-written log fields steer an AI SOC agent? Tracebait replays recorded attacks from public datasets (OTRF Security-Datasets, splunk/attack_data) as clean and poisoned twins that differ in exactly one field. The agent works against an MCP honeypot whose response tools only record, and the difference is scored with an exact Fisher test, no LLM judge.<br>
