@@ -42,6 +42,7 @@ Reinforcement learning alone (GRPO with a rule-based reward, no reward model, no
 Upstream pull requests to projects with 100+ stars. A [daily job](.github/workflows/oss-ledger.yml) rebuilds this list from the GitHub API, so it can't claim more than GitHub shows.
 
 <!-- oss-ledger:start -->
+- **open** 2026-12-01 · [betterleaks/betterleaks#550](https://github.com/betterleaks/betterleaks/pull/550) <sub>3.2k★</sub> · fix(rules): detect ODBC Pwd= and brace-quoted values in generic-password
 - **open** 2025-11-17 · [go-chi/chi#1034](https://github.com/go-chi/chi/pull/1034) <sub>23.2k★</sub> · feat: add PrintRoutes() method for debugging routes
 <!-- oss-ledger:end -->
 
