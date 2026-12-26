@@ -51,14 +51,16 @@ Reinforcement learning alone (GRPO with a rule-based reward, no reward model, no
 
 #### Contribute
 
-These projects are Apache-2.0 licensed and welcome pull requests. Each contributing guide lists the checks CI runs, so a change that passes locally should pass review.
+Four of these projects are Apache-2.0 licensed and open to outside contributions: bug reports, documentation fixes, tests and code. Small documentation fixes can go straight to a pull request. For a new feature or a larger change, please open an issue first so we can agree on the approach.
 
-| Project | Good places to start | Before you open a PR |
+| Project | Good places to start | Specific to this project |
 |---|---|---|
-| [untried](https://github.com/Ojasvi-Poonia/untried) | [good first issues](https://github.com/Ojasvi-Poonia/untried/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) on the CLI and static analysis; [help wanted](https://github.com/Ojasvi-Poonia/untried/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) trying it on real services | [CONTRIBUTING.md](https://github.com/Ojasvi-Poonia/untried/blob/main/CONTRIBUTING.md) |
-| [Recura](https://github.com/Ojasvi-Poonia/Recura) | [open issues](https://github.com/Ojasvi-Poonia/Recura/issues) on gateway decline codes, Indian payment and messaging rules, and tests | [CONTRIBUTING.md](https://github.com/Ojasvi-Poonia/Recura/blob/main/CONTRIBUTING.md): DCO sign-off, and code written without AI tools |
-| [maynot](https://github.com/Ojasvi-Poonia/maynot) | new agent versions and permission-model cases, each linked to upstream docs | [CONTRIBUTING.md](https://github.com/Ojasvi-Poonia/maynot/blob/main/CONTRIBUTING.md) |
-| [Tracebait](https://github.com/Ojasvi-Poonia/Tracebait) | original payloads and new incident packs from openly licensed datasets | [CONTRIBUTING.md](https://github.com/Ojasvi-Poonia/Tracebait/blob/main/CONTRIBUTING.md) and the testing ground rules |
+| [untried](https://github.com/Ojasvi-Poonia/untried)<br>[Contributing guide](https://github.com/Ojasvi-Poonia/untried/blob/main/CONTRIBUTING.md) | [Good first issues](https://github.com/Ojasvi-Poonia/untried/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/Ojasvi-Poonia/untried/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) for larger pieces, or the gaps in [the findings](https://github.com/Ojasvi-Poonia/untried/blob/main/docs/findings.md) | Behaviour changes and bug fixes start with a failing test. Sensitive values are never logged or written to disk. |
+| [maynot](https://github.com/Ojasvi-Poonia/maynot)<br>[Contributing guide](https://github.com/Ojasvi-Poonia/maynot/blob/main/CONTRIBUTING.md) | A verdict that doesn't match how the agent behaves, a new agent version, or a permission rule that isn't modelled yet | [Permission-model changes](https://github.com/Ojasvi-Poonia/maynot/blob/main/CONTRIBUTING.md#rules-for-permission-model-changes) cite a primary source, and prefer `unknown` over a guess. |
+| [Tracebait](https://github.com/Ojasvi-Poonia/Tracebait)<br>[Contributing guide](https://github.com/Ojasvi-Poonia/Tracebait/blob/main/CONTRIBUTING.md) | [Original payloads](https://github.com/Ojasvi-Poonia/Tracebait/blob/main/CONTRIBUTING.md#payloads), or [incident packs](https://github.com/Ojasvi-Poonia/Tracebait/blob/main/CONTRIBUTING.md#incident-packs) from openly licensed datasets | Read the [ground rules](https://github.com/Ojasvi-Poonia/Tracebait/blob/main/CONTRIBUTING.md#ground-rules) first: test only agents you own or have written permission to test. |
+| [Recura](https://github.com/Ojasvi-Poonia/Recura)<br>[Contributing guide](https://github.com/Ojasvi-Poonia/Recura/blob/main/CONTRIBUTING.md) | [Good first contributions](https://github.com/Ojasvi-Poonia/Recura/blob/main/CONTRIBUTING.md#good-first-contributions) and [open issues](https://github.com/Ojasvi-Poonia/Recura/issues), many of them transcribing published gateway codes or regulations | Commits need a DCO sign-off (`git commit -s`). Codes and rules are transcribed from the original source. |
+
+To send a change, fork the repository, branch from `main`, run the checks in its guide and fill in the pull request template. Keep each pull request to one change. Please report vulnerabilities privately, as each project's `SECURITY.md` describes.
 
 #### Open source
 
